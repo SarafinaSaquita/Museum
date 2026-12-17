@@ -1,0 +1,679 @@
+{
+  "info": {
+    "total": 24
+  },
+  "data": [
+    {
+      "id": 1,
+      "title": "Senja di Teluk Biru",
+      "creation_date": "2019",
+      "type": "Painting",
+      "department": "Seni Lukis",
+      "technique": "Cat minyak di atas kanvas",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Matahari terbenam yang memantul di teluk tenang, dengan lapisan perbukitan biru yang saling bertumpuk.",
+      "featured": true,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Raras Wulandari (Indonesia, lahir 1988)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_01.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_01.jpg"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "Kabut Pagi Bromo",
+      "creation_date": "2021",
+      "type": "Painting",
+      "department": "Seni Lukis",
+      "technique": "Cat akrilik di atas kanvas",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Suasana pagi berkabut di dataran tinggi, dengan warna lembut yang memberi kesan sejuk dan hening.",
+      "featured": true,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Dimas Aryaputra (Indonesia, lahir 1991)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_02.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_02.jpg"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Ladang Jingga",
+      "creation_date": "2017",
+      "type": "Painting",
+      "department": "Seni Lukis",
+      "technique": "Cat minyak di atas kanvas",
+      "culture": [
+        "Ukraina"
+      ],
+      "description": "Hamparan ladang yang diterpa cahaya sore hangat, dilukis dengan sapuan warna jingga yang berani.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Maria Kovalenko (Ukraina, lahir 1979)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_03.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_03.jpg"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "Laut Setelah Hujan",
+      "creation_date": "2015",
+      "type": "Painting",
+      "department": "Seni Lukis",
+      "technique": "Cat air di atas kertas",
+      "culture": [
+        "Jepang"
+      ],
+      "description": "Lanskap pesisir sesaat setelah hujan reda, dengan palet biru kehijauan yang tenang.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Hiroshi Tanabe (Jepang, lahir 1965)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_04.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_04.jpg"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Bukit Zamrud",
+      "creation_date": "2022",
+      "type": "Painting",
+      "department": "Seni Lukis",
+      "technique": "Cat akrilik di atas kanvas",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Perbukitan hijau yang berlapis, menggambarkan kesuburan alam tropis di bawah langit pagi.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Salma Nurhadi (Indonesia, lahir 1995)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_05.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_05.jpg"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Fajar di Dataran Tinggi",
+      "creation_date": "2012",
+      "type": "Painting",
+      "department": "Seni Lukis",
+      "technique": "Cat minyak di atas kanvas",
+      "culture": [
+        "Prancis"
+      ],
+      "description": "Langit fajar berwarna ungu dan merah muda di atas siluet perbukitan yang gelap.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Lucas Moreau (Prancis, lahir 1972)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_06.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_06.jpg"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "Penjaga Sunyi",
+      "creation_date": "2018",
+      "type": "Sculpture",
+      "department": "Seni Patung",
+      "technique": "Perunggu cor",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Susunan bentuk geometris dari perunggu yang berdiri tegak, melambangkan sosok penjaga yang diam.",
+      "featured": true,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Bayu Prakoso (Indonesia, lahir 1983)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_07.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_07.jpg"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Keseimbangan Tiga",
+      "creation_date": "2016",
+      "type": "Sculpture",
+      "department": "Seni Patung",
+      "technique": "Marmer putih",
+      "culture": [
+        "Jerman"
+      ],
+      "description": "Tiga bentuk batu yang disusun saling menopang untuk menggambarkan keseimbangan dan kehati-hatian.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Anneliese Brandt (Jerman, lahir 1970)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_08.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_08.jpg"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "title": "Menara Kecil",
+      "creation_date": "2020",
+      "type": "Sculpture",
+      "department": "Seni Patung",
+      "technique": "Kayu jati",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Patung kayu bersusun yang menyerupai menara mungil, dipoles halus hingga serat kayunya terlihat.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Putu Gede Arta (Indonesia, lahir 1980)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_09.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_09.jpg"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "title": "Gema Batu",
+      "creation_date": "2014",
+      "type": "Sculpture",
+      "department": "Seni Patung",
+      "technique": "Granit",
+      "culture": [
+        "Jepang"
+      ],
+      "description": "Bentuk batu yang dipahat sederhana, mengajak penonton merenungkan gema dan ruang kosong.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Kenji Morimoto (Jepang, lahir 1968)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_10.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_10.jpg"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "title": "Sang Penantang",
+      "creation_date": "2019",
+      "type": "Sculpture",
+      "department": "Seni Patung",
+      "technique": "Tanah liat bakar",
+      "culture": [
+        "Mesir"
+      ],
+      "description": "Susunan bentuk tanah liat berwarna hangat yang tampak menjulang dengan percaya diri.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Yusuf Al Farouk (Mesir, lahir 1985)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_11.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_11.jpg"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Kontur Gunung Kelud",
+      "creation_date": "2020",
+      "type": "Drawing",
+      "department": "Seni Gambar",
+      "technique": "Tinta di atas kertas",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Garis-garis bergelombang yang berlapis menirukan kontur lereng gunung dari kejauhan.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Ratih Kusuma (Indonesia, lahir 1990)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_12.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_12.jpg"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "title": "Spiral Angin",
+      "creation_date": "2018",
+      "type": "Drawing",
+      "department": "Seni Gambar",
+      "technique": "Arang di atas kertas",
+      "culture": [
+        "Italia"
+      ],
+      "description": "Satu garis spiral panjang yang berputar keluar, menggambarkan gerak angin yang tak berhenti.",
+      "featured": true,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Elena Rossi (Italia, lahir 1982)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_13.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_13.jpg"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "title": "Cahaya Menyebar",
+      "creation_date": "2017",
+      "type": "Drawing",
+      "department": "Seni Gambar",
+      "technique": "Tinta di atas kertas",
+      "culture": [
+        "Jepang"
+      ],
+      "description": "Garis-garis memancar dari satu titik, menggambarkan cahaya yang menyebar ke segala arah.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Taro Ishikawa (Jepang, lahir 1975)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_14.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_14.jpg"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "title": "Lanskap Garis",
+      "creation_date": "2021",
+      "type": "Drawing",
+      "department": "Seni Gambar",
+      "technique": "Pensil di atas kertas",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Lanskap yang disederhanakan menjadi garis-garis ritmis dengan ketebalan yang konsisten.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Nadia Pratama (Indonesia, lahir 1993)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_15.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_15.jpg"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "title": "Napas Hutan",
+      "creation_date": "2013",
+      "type": "Drawing",
+      "department": "Seni Gambar",
+      "technique": "Tinta di atas kertas",
+      "culture": [
+        "Swedia"
+      ],
+      "description": "Garis berlapis yang bergerak naik turun seperti napas hutan di pagi hari.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Oskar Lindqvist (Swedia, lahir 1969)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_16.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_16.jpg"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "title": "Kawung Senja",
+      "creation_date": "2016",
+      "type": "Textile",
+      "department": "Tekstil Nusantara",
+      "technique": "Batik tulis",
+      "culture": [
+        "Jawa"
+      ],
+      "description": "Motif lingkaran yang tersusun bergantian, warna emas di atas dasar biru tua yang dalam.",
+      "featured": true,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Sri Hartati (Indonesia, lahir 1962)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_17.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_17.jpg"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "title": "Parang Samudra",
+      "creation_date": "2019",
+      "type": "Textile",
+      "department": "Tekstil Nusantara",
+      "technique": "Batik cap",
+      "culture": [
+        "Jawa"
+      ],
+      "description": "Kain berwarna cokelat soga dengan motif lingkaran berulang yang dibuat dengan cap tembaga.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Wahyu Santoso (Indonesia, lahir 1974)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_18.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_18.jpg"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "title": "Tenun Bintang Malam",
+      "creation_date": "2022",
+      "type": "Textile",
+      "department": "Tekstil Nusantara",
+      "technique": "Tenun ikat",
+      "culture": [
+        "Bali"
+      ],
+      "description": "Motif bintang berwarna merah dan emas di atas dasar biru malam, ditenun dengan tangan.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Ni Luh Sari (Indonesia, lahir 1981)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_19.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_19.jpg"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "title": "Jumputan Pelangi",
+      "creation_date": "2023",
+      "type": "Textile",
+      "department": "Tekstil Nusantara",
+      "technique": "Jumputan",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Kain berwarna cerah dengan pola lingkaran yang dihasilkan dari teknik ikat dan celup.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Dewi Anjani (Indonesia, lahir 1989)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_20.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_20.jpg"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "title": "Matahari Kota",
+      "creation_date": "2018",
+      "type": "Print",
+      "department": "Seni Grafis",
+      "technique": "Sablon",
+      "culture": [
+        "Swiss"
+      ],
+      "description": "Bidang warna datar dengan lingkaran besar sebagai matahari di atas bangunan yang disederhanakan.",
+      "featured": true,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Felix Baumann (Swiss, lahir 1977)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_21.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_21.jpg"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "title": "Bidang Merah",
+      "creation_date": "2020",
+      "type": "Print",
+      "department": "Seni Grafis",
+      "technique": "Cetak balok kayu",
+      "culture": [
+        "Jepang"
+      ],
+      "description": "Komposisi balok warna tegas yang dicetak berlapis dengan tinta berwarna kuat.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Aiko Yamada (Jepang, lahir 1986)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_22.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_22.jpg"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "title": "Ritme Geometri",
+      "creation_date": "2021",
+      "type": "Print",
+      "department": "Seni Grafis",
+      "technique": "Litografi",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Bentuk geometris berulang yang menciptakan irama visual, ditambah tekstur titik di bagian atas.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Rizky Mahendra (Indonesia, lahir 1992)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_23.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_23.jpg"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "title": "Pasar Senja",
+      "creation_date": "2019",
+      "type": "Print",
+      "department": "Seni Grafis",
+      "technique": "Cetak linoleum",
+      "culture": [
+        "Indonesia"
+      ],
+      "description": "Suasana pasar di sore hari yang diringkas menjadi bidang-bidang warna dan garis tegas.",
+      "featured": false,
+      "creditline": "Data dummy - Museum Explorer (UTS Pemrograman Mobile)",
+      "url": "",
+      "creators": [
+        {
+          "description": "Citra Lestari (Indonesia, lahir 1987)"
+        }
+      ],
+      "images": {
+        "web": {
+          "url": "assets/images/art_24.jpg"
+        },
+        "print": {
+          "url": "assets/images/art_24.jpg"
+        }
+      }
+    }
+  ]
+}
